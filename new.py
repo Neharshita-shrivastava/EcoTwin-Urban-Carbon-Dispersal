@@ -121,3 +121,65 @@ def main():
 
 
 main()
+def delete_student():
+    roll = input("Enter Roll Number: ")
+
+    if roll in students:
+        del students[roll]
+        print("Student deleted successfully!")
+    else:
+        print("Student not found!")
+
+
+def calculate_average():
+    if not students:
+        print("No records available!")
+        return
+
+    total = sum(s["marks"] for s in students.values())
+    average = total / len(students)
+
+    print("Average Marks:", average)
+
+
+def main():
+
+    while True:
+        print("\n===== STUDENT MANAGEMENT SYSTEM =====")
+        print("1. Add Student")
+        print("2. View Students")
+        print("3. Search Student")
+        print("4. Update Student")
+        print("5. Delete Student")
+        print("6. Calculate Average")
+        print("7. Exit")
+
+        choice = input("Enter Your Choice: ")
+
+        if choice == "1":
+            add_student()
+
+        elif choice == "2":
+            view_students()
+
+        elif choice == "3":
+            search_student()
+
+        elif choice == "4":
+            update_student()
+
+        elif choice == "5":
+            delete_student()
+
+        elif choice == "6":
+            calculate_average()
+
+        elif choice == "7":
+            print("Thank you for using the system!")
+            break
+
+        else:
+            print("Invalid Choice! Try Again.")
+
+
+main()

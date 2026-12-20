@@ -1,5 +1,6 @@
 # EcoTwin-Urban-Carbon-Dispersal
 EcoTwin-Urban-Carbon-Dispersal
+<<<<<<< HEAD
 ### Step 1: Create README.md
 
 In VS Code:
@@ -111,3 +112,5 @@ Open VS Code terminal:
 git add README.md
 git commit -m "Added project README"
 git push
+=======
+>>>>>>> origin/master
